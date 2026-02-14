@@ -46,7 +46,7 @@ PG_CONFIG = {
 AI_CONFIG = {
     "model_provider": os.getenv("MODEL_PROVIDER", "ollama"),  # "ollama" or "openai"
     "ollama_base_url": os.getenv("OLLAMA_BASE_URL", "http://localhost:11434"),
-    "ollama_model": os.getenv("OLLAMA_MODEL", "gemma3:latest"),
+    "ollama_model": os.getenv("OLLAMA_MODEL", "iKhalid/ALLAM:7b"),
     "openai_api_key": os.getenv("OPENAI_API_KEY", ""),
     "openai_model": os.getenv("OPENAI_MODEL", "gpt-4"),
     "ollama_options": {
@@ -57,7 +57,7 @@ AI_CONFIG = {
     },
     # Translation settings (TranslateGemma for Arabic support)
     "translation_model": os.getenv("TRANSLATION_MODEL", "translategemma:4b"),
-    "translation_enabled": os.getenv("TRANSLATION_ENABLED", "true").lower() == "true",
+    "translation_enabled": os.getenv("TRANSLATION_ENABLED", "False").lower() == "False",
 }
 
 # LangGraph Configuration

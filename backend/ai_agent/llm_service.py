@@ -20,7 +20,7 @@ class LLMService:
     def __init__(self):
         self.provider = AI_CONFIG.get("model_provider", "ollama")
         self.base_url = AI_CONFIG.get("ollama_base_url", "http://localhost:11434")
-        self.model = AI_CONFIG.get("ollama_model", "gemma3:latest")
+        self.model = AI_CONFIG.get("ollama_model", "iKhalid/ALLAM:7b")
         self.options = AI_CONFIG.get("ollama_options", {})
         self.prompt_manager = get_prompt_manager()
         self.translator = get_translation_service()
